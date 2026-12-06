@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>12 Plato Brewing · เมนู / Menu</title>
+<meta name="description" content="เมนูอาหาร 12 Plato Brewing บางนา · 12 Plato Brewing food menu, Bangna">
+<meta property="og:type" content="website">
+<meta property="og:title" content="12 Plato Brewing · เมนู / Menu">
+<meta property="og:description" content="เมนูอาหาร 12 Plato Brewing บางนา · 12 Plato Brewing food menu, Bangna">
+<meta property="og:url" content="https://12platobrewing.github.io/Menu/">
+<meta property="og:image" content="https://12platobrewing.github.io/Menu/og.jpg">
+<meta property="og:image:width" content="858">
+<meta property="og:image:height" content="858">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="12 Plato Brewing · เมนู / Menu">
+<meta name="twitter:description" content="เมนูอาหาร 12 Plato Brewing บางนา · 12 Plato Brewing food menu, Bangna">
+<meta name="twitter:image" content="https://12platobrewing.github.io/Menu/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Montserrat:wght@400;500;600;700;800&family=Noto+Sans+Thai+Looped:wght@300;400;500;700&display=swap">
+<style>
+:root{
+  --red:#dd0008;--yellow:#eca800;--teal:#04818a;--blue:#006cb5;
+  --paper:#fff;--ink:#1c1b1c;--soft:#555;--line:#eee;--dash:#ddd;--dot:#ccc;
+  --m-yellow:#f0bb35;--m-teal:#1d7a7e;
+  --f-d:"Montserrat","Noto Sans Thai Looped",system-ui,sans-serif;
+  --f-b:"Barlow Condensed","Noto Sans Thai Looped","Arial Narrow",sans-serif;
+  --f-t:"Noto Sans Thai Looped","Montserrat",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f3f1ee;color:var(--ink);font-family:var(--f-t);font-size:15px;line-height:1.5;-webkit-text-size-adjust:100%}
+#page{max-width:480px;margin:0 auto;background:var(--paper);min-height:100vh;box-shadow:0 0 30px rgba(0,0,0,.08)}
+button{font:inherit;color:inherit}
+
+/* header V3 */
+.hd{position:relative;background:var(--red);color:#fff;padding:18px 16px 28px;overflow:hidden;display:grid;gap:4px}
+.hd .row{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1}
+.hd img{height:24px;width:auto}
+.hd .big{position:relative;z-index:1;font-family:var(--f-d);font-weight:800;font-size:40px;line-height:1.1;margin:22px 0 0}
+.hd .sub{position:relative;z-index:1;font-family:var(--f-b);font-weight:600;letter-spacing:.14em;font-size:13px;margin:0}
+.g1{position:absolute;width:130px;height:130px;border-radius:50%;background:var(--yellow);right:-30px;top:-30px}
+.g2{position:absolute;width:0;height:0;border-left:50px solid transparent;border-right:50px solid transparent;border-bottom:86px solid var(--teal);right:70px;bottom:-24px;transform:rotate(14deg)}
+.g3{position:absolute;width:70px;height:46px;background:var(--blue);right:-10px;bottom:20px;transform:rotate(-18deg)}
+.lang{display:inline-flex;border:1.5px solid #fff;border-radius:999px;overflow:hidden;font-family:var(--f-b);font-weight:700;font-size:14px}
+.lang button{border:0;background:transparent;color:#fff;padding:4px 14px;cursor:pointer;min-height:44px;min-width:44px}
+.lang button[aria-pressed="true"]{background:#fff;color:var(--red)}
+
+/* tabs */
+.tabs{position:sticky;top:0;z-index:5;background:#fff;display:flex;gap:20px;overflow-x:auto;padding:0 16px;border-bottom:1px solid var(--line);scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:0 0 auto;font-family:var(--f-b);font-weight:700;font-size:16px;letter-spacing:.04em;text-transform:uppercase;color:var(--soft);text-decoration:none;padding:13px 0 8px;border-bottom:3px solid transparent;min-height:44px}
+.tabs a.on{color:var(--red);border-color:var(--red)}
+
+/* section title */
+section{scroll-margin-top:52px}
+.sec{padding:0 14px 6px}
+.st{margin:26px -14px 14px;padding:10px 14px;background:var(--bar)}
+.st b{font-family:var(--f-b);font-weight:700;font-size:30px;line-height:1;text-transform:uppercase;color:var(--ink)}
+
+/* placeholder */
+.ph{position:relative;overflow:hidden;display:block;background:#006cb5;width:100%;height:100%}
+.ph::before{content:"";position:absolute;inset:0;background:var(--bgx)}
+.ph::after{content:"";position:absolute;width:58%;aspect-ratio:1;border-radius:50%;left:21%;top:50%;transform:translateY(-50%);background:radial-gradient(circle,#fff 0 52%,#e9e4dc 53% 60%,#fff 61%);box-shadow:0 6px 14px rgba(0,0,0,.25)}
+.ph.v0{--bgx:linear-gradient(118deg,#f0bb35 0 30%,transparent 30%),linear-gradient(200deg,#e0473f 0 14%,transparent 14%)}
+.ph.v1{--bgx:linear-gradient(160deg,#cfcac3 0 55%,transparent 55%),linear-gradient(20deg,#f0bb35 0 18%,transparent 18%)}
+.ph.v2{--bgx:linear-gradient(70deg,#e0473f 0 26%,transparent 26%),linear-gradient(250deg,#f0bb35 0 22%,transparent 22%)}
+.ph .pl{position:absolute;z-index:1;left:0;right:0;bottom:8px;text-align:center;font-family:var(--f-b);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+
+/* cards (menu book style) */
+.bento{display:grid;grid-template-columns:1fr 1fr;gap:22px 12px}
+.card{cursor:pointer;-webkit-tap-highlight-color:transparent;border:0;padding:0;text-align:left;background:none;width:100%;display:grid;gap:10px;align-content:start;scroll-margin-top:60px}
+.card:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.card.hero{grid-column:1/-1}
+.pic{position:relative;aspect-ratio:4/5;overflow:hidden;background:#eee}
+.card.hero .pic{aspect-ratio:16/11}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.flash{animation:fl 1.2s ease}
+@keyframes fl{0%,60%{outline:3px solid var(--yellow);outline-offset:4px}100%{outline:3px solid transparent}}
+.bdg{position:absolute;top:12px;left:-4px;display:flex;flex-direction:column;align-items:flex-start;gap:4px;z-index:2}
+.bdg b{font-family:var(--f-b);font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#fff;background:var(--bc);font-size:14px;padding:5px 12px 6px 14px;clip-path:polygon(0 0,100% 0,88% 50%,100% 100%,0 100%);line-height:1.1}
+.card.hero .bdg b{font-size:16px}
+.mi{display:grid;grid-template-columns:auto 1fr auto;column-gap:6px;align-items:start}
+.no{width:22px;height:22px;border-radius:50%;background:var(--m-yellow);color:#fff;font-family:var(--f-b);font-weight:700;font-size:13px;display:grid;place-items:center;margin-top:1px;text-shadow:0 0 1px rgba(0,0,0,.35)}
+.nm{font-family:var(--f-d);font-weight:600;font-size:14px;line-height:1.25}
+.card.hero .nm{font-size:18px}
+.chef{height:22px;width:auto;vertical-align:-5px;margin-left:3px}
+.pr{font-family:var(--f-d);font-weight:600;font-size:15px;white-space:nowrap;line-height:1.25;text-align:right}
+.card.hero .pr{font-size:19px}
+.from{font-family:var(--f-d);font-size:10px;font-weight:500;color:var(--soft);display:block;line-height:1}
+.rest{grid-column:2/-1;display:grid;gap:3px;margin-top:3px}
+.ing{font-family:var(--f-d);font-size:11px;line-height:1.45;color:var(--soft)}
+.card.hero .ing{font-size:12px}
+.ing span{display:block}
+.ptab{display:grid;margin-top:4px;border-top:1px dashed var(--dash);padding-top:4px}
+.ptab .r{display:flex;align-items:baseline;gap:6px;font-family:var(--f-d);font-size:12px;padding:1px 0}
+.ptab .r i{flex:1;border-bottom:1.5px dotted var(--dot);transform:translateY(-3px)}
+.ptab .r b{font-weight:600}
+.ptab .r.add{color:var(--m-teal)}
+.ptab .r.add b{color:var(--m-teal)}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:3px;align-items:center}
+.chip{font-family:var(--f-d);font-size:11px;border:1px solid #ccc;border-radius:999px;padding:1px 8px;color:var(--soft);background:#fff}
+.chip.k{border:0;background:none;padding:0;font-weight:600;color:var(--ink);flex:0 0 100%}
+.pills{display:flex;flex-wrap:wrap;gap:4px;margin-top:3px}
+.pill{font-family:var(--f-b);font-weight:600;font-size:12px;line-height:1;color:#fff;padding:3px 7px 4px;border-radius:5px}
+.pill.S{background:#4f97c0}.pill.D{background:#f0c35a}.pill.N{background:#e07b62}.pill.G{background:#4fa9a8}.pill.V{background:#6fa356}
+.soon{font-family:var(--f-d);font-size:10.5px;color:var(--soft);border:1px dashed #bbb;border-radius:4px;padding:2px 6px;justify-self:start;margin-top:3px}
+
+/* HOT row */
+.hot{display:flex;gap:10px;overflow-x:auto;padding:4px 14px 8px;scroll-snap-type:x mandatory;scroll-padding-left:14px;scrollbar-width:none}
+.hot::-webkit-scrollbar{display:none}
+.hc{flex:0 0 132px;scroll-snap-align:start;border:0;background:none;padding:0;text-align:left;cursor:pointer;display:grid;gap:6px;align-content:start}
+.hc .pic{aspect-ratio:4/5}
+.hc .bdg b{font-size:12px;padding:4px 10px 5px 12px}
+.hc .nm{font-size:12.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hc .pr{font-size:13px;text-align:left}
+
+/* promotion */
+.promo{display:flex;gap:10px;overflow-x:auto;padding:4px 14px 8px;scroll-snap-type:x mandatory;scroll-padding-left:14px;scrollbar-width:none}
+.promo::-webkit-scrollbar{display:none}
+.pc{flex:0 0 84%;scroll-snap-align:start;border:0;border-radius:14px;overflow:hidden;background:var(--red);color:#fff;text-align:left;padding:0;cursor:pointer;display:grid;align-content:start}
+.pc .pic{aspect-ratio:16/8}
+.pc .pb{padding:10px 14px 14px;display:grid;gap:3px}
+.pc .pn{font-family:var(--f-b);font-weight:700;font-size:23px;letter-spacing:.03em}
+.pc .pp{font-family:var(--f-b);font-weight:700;color:#ffe08a;font-size:22px}
+.pc .ps{font-size:12px;color:#fff;opacity:.95}
+
+/* beverage */
+.bev{display:grid;gap:12px;padding:0 0 4px}
+.bv{display:grid;gap:2px;padding-bottom:10px;border-bottom:1px solid var(--line);cursor:default}
+.bv .top{display:flex;align-items:baseline;gap:8px;font-family:var(--f-d);font-weight:600;font-size:14.5px}
+.bv .top i{flex:1;border-bottom:1.5px dotted var(--dot);transform:translateY(-3px)}
+
+/* story + footer */
+.story{margin:28px 0 0;padding:16px;border:1.5px dashed #ccc;border-radius:10px;font-size:14px}
+.story h3{margin:0 0 4px;font-family:var(--f-b);font-size:22px;text-transform:uppercase}
+.story p{margin:0;color:var(--soft)}
+footer{margin-top:28px;background:#1c1b1c;color:#fff;padding:24px 16px 40px;display:grid;gap:14px;font-size:13.5px}
+footer h4{margin:0 0 6px;font-family:var(--f-b);font-size:17px;letter-spacing:.08em;text-transform:uppercase}
+footer .legend{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
+footer .chefl{display:flex;align-items:center;gap:8px}
+footer .chefl img{height:26px}
+footer a{color:#fff;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:10px 0;min-height:44px}
+footer .links{display:flex;flex-wrap:wrap;gap:0 18px}
+footer .note{font-family:var(--f-b);font-size:16px;letter-spacing:.04em}
+footer .ver{opacity:.55;font-size:11px}
+
+/* detail sheet */
+#ov{position:fixed;inset:0;background:rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}
+#ov.on{opacity:1;pointer-events:auto}
+#sheet{position:fixed;left:50%;bottom:0;width:100%;max-width:480px;max-height:92vh;overflow-y:auto;background:#fff;border-radius:18px 18px 0 0;transform:translate(-50%,100%);transition:transform .25s;z-index:21;overscroll-behavior:contain}
+#sheet.on{transform:translate(-50%,0)}
+#sheet .pic{aspect-ratio:4/3;border-radius:18px 18px 0 0}
+#sheet .in{padding:14px 16px 28px;display:grid;gap:6px}
+#sheet .nm{font-size:20px}
+#sheet .pr{font-size:21px}
+#sheet .ing{font-size:13px}
+#sheet .hdr{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+#close{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);font-size:24px;line-height:1;cursor:pointer;z-index:3;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#sheet,#ov{transition:none}.flash{animation:none}}
+</style>
+</head>
+<body>
+<div id="page">
+  <header class="hd">
+    <span class="g1"></span><span class="g2"></span><span class="g3"></span>
+    <div class="row"><img src="logo-white.svg" alt="12 Plato"><div class="lang" role="group" aria-label="Language"><button type="button" data-l="th">TH</button><button type="button" data-l="en">EN</button></div></div>
+    <p class="big" id="big"></p>
+    <p class="sub">CRAFT FOOD · CRAFT DRINKS</p>
+  </header>
+  <nav class="tabs" id="tabs" aria-label="Menu categories"></nav>
+  <main id="app"></main>
+  <footer id="foot"></footer>
+</div>
+<div id="ov"></div>
+<div id="sheet" role="dialog" aria-modal="true" aria-hidden="true"><button id="close" type="button" aria-label="Close">×</button><div id="sheetbody"></div></div>
+
+<script>
+var SHOW_STORY=false; /* D61: hidden until content exists */
+var DATA={"version":"1.0.1","generated":"2026-12-06","categories":["Promotion","12 Plato Signatures","Appetizer","Salad","Wingstop","Sharing","A La Carte","Side Dish","Dessert","Beverage"],"items":[{"id":"P004","cat":"Promotion","order":1,"name":{"en":"DUO SET","th":"ดูโอเซ็ต"},"price":1414,"ing":{"en":[],"th":[]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":[],"photo":null,"photoMode":"placeholder","promo":true,"hot":false,"incomplete":false,"soon":true,"mktText":""},{"id":"P005","cat":"Promotion","order":2,"name":{"en":"Single Combo Set","th":"ซิงเกิล คอมโบ เซ็ต"},"price":390,"ing":{"en":[],"th":[]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":[],"photo":null,"photoMode":"placeholder","promo":true,"hot":false,"incomplete":false,"soon":true,"mktText":""},{"id":"M008","cat":"12 Plato Signatures","order":1,"name":{"en":"Akami Tuna Tostada","th":"ทูน่าทอสทาด้า"},"price":240,"ing":{"en":["Akami Tuna On A Crispy Corn Chip","Mexican–Japanese Fusion Sauce","Guacamole","Tomato Caviar"],"th":["ทูน่าอากามิบนแผ่นข้าวโพดกรอบ","ซอสฟิวชันเม็กซิกัน–ญี่ปุ่น","กัวคาโมเล่","คาเวียร์มะเขือเทศ"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":true,"alg":["S","D","N"],"photo":"photos/M008.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M001","cat":"12 Plato Signatures","order":2,"name":{"en":"Calamari with Sour Crunch","th":"คารามารี่ผักกาดดองกรอบ"},"price":210,"ing":{"en":["Crispy Squid","Deep-Fried Pickle","Tartar Sauce"],"th":["ปลาหมึกทอดกรอบ","ผักกาดดองชุบแป้งทอด","ซอสทาร์ทาร์"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":true,"alg":["S","D","G"],"photo":"photos/M001.webp","photoMode":"photo","promo":false,"hot":true,"incomplete":false,"soon":false,"mktText":""},{"id":"N001","cat":"12 Plato Signatures","order":3,"name":{"en":"Mash & Beef Bourguignon","th":"มันบด & บูกินยองเนื้อ"},"price":265,"ing":{"en":[],"th":[]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":[],"photo":"photos/N001.webp","photoMode":"photo","promo":false,"hot":true,"incomplete":true,"soon":false,"mktText":""},{"id":"M017","cat":"12 Plato Signatures","order":4,"name":{"en":"Mexican BBQ Ribs","th":"ซี่โครงบาบีคิวสไตล์เม็กซิกัน"},"price":535,"ing":{"en":["Slow Cook Pork Ribs","House Blend Seasoning","Homemade Sauerkraut","Mexican BBQ Style Sauce"],"th":["ซี่โครงหมูตุ๋นช้า","ผงเครื่องเทศสูตรร้าน","ซาวเคราท์ทำเอง","ซอสบาร์บีคิวสไตล์เม็กซิกัน"]},"opt":{"en":{"sizes":[],"adds":[["Swap French fries for sweet potato fries",25]],"chips":[]},"th":{"sizes":[],"adds":[["เปลี่ยนเฟรนช์ฟรายส์เป็นมันหวาน",25]],"chips":[]}},"chef":false,"alg":["N","G"],"photo":"photos/M017.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M031","cat":"12 Plato Signatures","order":5,"name":{"en":"Pasta Frutti di Mare","th":"พาสต้าทะเลมารินาร่าครีม"},"price":330,"ing":{"en":["Seafood Stir-Fried with White Wine","Ebiko","Tomato Cream Sauce"],"th":["ซีฟู้ดผัดไวน์ขาว","ไข่กุ้ง (เอบิโกะ)","ซอสครีมมะเขือเทศ"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[{"k":"Pasta","v":["Spaghetti","Fettuccine"]}]},"th":{"sizes":[],"adds":[],"chips":[{"k":"เส้น","v":["Spaghetti","Fettuccine"]}]}},"chef":false,"alg":["S","D","G"],"photo":"photos/M031.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M027","cat":"12 Plato Signatures","order":6,"name":{"en":"12 Plato Mixed Grill","th":"12 เพลโต มิกซ์กริลล์"},"price":1190,"ing":{"en":["Marinate Pork Neck","Wagyu Hanger 150 G.","Chicken Thighs With Turmeric","Grilled Vegetable","Jaew 2 Ways & Homemade Sweet & Sour Sauce"],"th":["คอหมูหมัก","เนื้อแฮงเกอร์วากิว 150 กรัม","สะโพกไก่หมักขมิ้น","ผักย่าง","แจ่ว 2 แบบ & ซอสเปรี้ยวหวานทำเอง"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[{"k":"Doneness","v":["Rare","Medium Rare","Medium"]}]},"th":{"sizes":[],"adds":[],"chips":[{"k":"ระดับความสุก","v":["Rare","Medium Rare","Medium"]}]}},"chef":false,"alg":["S","G"],"photo":"photos/M027.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M002","cat":"Appetizer","order":1,"name":{"en":"Hat Yai Karaage","th":"หาดใหญ่คาราเกะ"},"price":180,"ing":{"en":["Thai-Style Marinated Fried Chicken","Crispy Onion","Homemade Sweet & Sour Sauce"],"th":["ไก่ทอดหมักสไตล์ไทย","หอมเจียวกรอบ","ซอสเปรี้ยวหวานทำเอง"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":["S","D","N","G"],"photo":"photos/M002.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M003","cat":"Appetizer","order":2,"name":{"en":"Turmeric Grilled Chicken with Japanese Scallion","th":"ไก่ย่างขมิ้นกับต้นหอมญี่ปุ่น"},"price":155,"ing":{"en":["Chicken Thighs with Turmeric","Homemade Sweet & Sour Sauce"],"th":["สะโพกไก่หมักขมิ้น","ซอสเปรี้ยวหวานทำเอง"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":["S"],"photo":"photos/M003.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M004","cat":"Appetizer","order":3,"name":{"en":"Fried Chicken Tendons with Cashew Nuts","th":"เอ็นข้อไก่ผัดเม็ดมะม่วง"},"price":180,"ing":{"en":["Crispy Chicken Tendons","Cashew Nuts","Chinese-Style Glazed Sauce"],"th":["เอ็นข้อไก่ทอดกรอบ","เม็ดมะม่วงหิมพานต์","ซอสเคลือบสไตล์จีน"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":["S","D","N"],"photo":"photos/M004.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M005","cat":"Appetizer","order":4,"name":{"en":"Sweet Potato Fries","th":"มันหวานซอสศรีราชามาโย"},"price":160,"ing":{"en":["Sweet Potato Fries","Sriracha Mayo"],"th":["มันหวานทอด","ซอสศรีราชามาโย"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":["D","G","V"],"photo":null,"photoMode":"placeholder","promo":false,"hot":true,"incomplete":false,"soon":false,"mktText":""},{"id":"M006","cat":"Appetizer","order":5,"name":{"en":"Mentaiko Fries","th":"เมนไทโกะฟรายส์"},"price":160,"ing":{"en":["French Fries (10mm)","Seaweed Seasoning","Mentaiko Mayo & Ketchup"],"th":["เฟรนช์ฟรายส์ (10 มม.)","ผงปรุงรสสาหร่าย","มาโยเมนไทโกะ & ซอสมะเขือเทศ"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":["S","D","G"],"photo":"photos/M006.webp","photoMode":"photo","promo":false,"hot":true,"incomplete":false,"soon":false,"mktText":""},{"id":"M007","cat":"Appetizer","order":6,"name":{"en":"Tajin Mix Nuts With Thai Herb","th":"ยำถั่วรวมทาจิน"},"price":120,"ing":{"en":["Cashew Nuts & Peanuts","Tajin (Mexican Spice Seasoning)","Thai Herbs & Pork Crackling"],"th":["เม็ดมะม่วงหิมพานต์ & ถั่วลิสง","ทาจิน (ผงเครื่องเทศเม็กซิกัน)","สมุนไพรไทย & แคบหมู"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":["N"],"photo":"photos/M007.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M009","cat":"Appetizer","order":7,"name":{"en":"Seared Shrimp with Fish Sauce","th":"กุ้งสะดุ้งน้ำปลา"},"price":270,"ing":{"en":["Shrimp Brined in Fish Sauce","Baby Cos","Seafood Sauce"],"th":["กุ้งแช่น้ำปลา","ผักคอสอ่อน","น้ำจิ้มซีฟู้ด"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":["S","D","G"],"photo":"photos/M009.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M011","cat":"Salad","order":1,"name":{"en":"Spicy Glass-Noodle / Instant Noodle Salad","th":"ยำวุ้นเส้น / มาม่า โบราณ"},"price":200,"ing":{"en":["Kanchanaburi Glass Noodles","Shrimp Oil","Thai Spicy Dressing (Minced Pork","Squid & Shrimp)"],"th":["วุ้นเส้นกาญจนบุรี","มันกุ้ง","น้ำยำรสจัด (หมูสับ","หมึก & กุ้ง)"]},"opt":{"en":{"sizes":[["Minced pork",200],["Seafood",260]],"adds":[],"chips":[{"k":"Noodles","v":["Glass noodles","Instant noodles"]}]},"th":{"sizes":[["หมูสับ",200],["ทะเล",260]],"adds":[],"chips":[{"k":"เส้น","v":["วุ้นเส้น","มาม่า"]}]}},"chef":false,"alg":["S","N"],"photo":"photos/M011.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M010","cat":"Salad","order":2,"name":{"en":"Caesar Salad Salted Fish Sauce","th":"ซีซาร์สลัดปลากุเลาเค็มตากใบ"},"price":220,"ing":{"en":["Baby Cos","Crispy Bacon","Butter Croutons","Homemade Caesar Dressing"],"th":["ผักคอสอ่อน","เบคอนกรอบ","ขนมปังกรอบเนย","น้ำสลัดซีซาร์ทำเอง"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":["S","D","G"],"photo":"photos/M010.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M012","cat":"Salad","order":3,"name":{"en":"Tofu Salad with Avocado","th":"สลัดเต้าหู้อะโวคาโด"},"price":225,"ing":{"en":["Hass Avocado","Kinu Tofu","Spring Onion Chili Oil"],"th":["อะโวคาโดแฮส","เต้าหู้คินุ","น้ำมันพริกต้นหอม"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":["S","N","G"],"photo":"photos/M012.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"N002","cat":"Salad","order":4,"name":{"en":"Seared Tuna with Mango Spicy Salad","th":"ตำมะม่วงทูน่าเซีย"},"price":285,"ing":{"en":[],"th":[]},"opt":{"en":{"sizes":[],"adds":[],"chips":[{"k":"Spice level","v":["Regular","Extra spicy"]}]},"th":{"sizes":[],"adds":[],"chips":[{"k":"ระดับความเผ็ด","v":["เผ็ดปกติ","เผ็ดมาก"]}]}},"chef":false,"alg":[],"photo":"photos/N002.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":true,"soon":false,"mktText":""},{"id":"N003","cat":"Salad","order":5,"name":{"en":"Spicy Grilled Pork Neck Salad with Holy Basil","th":"เห่าดงคอหมูย่าง"},"price":250,"ing":{"en":[],"th":[]},"opt":{"en":{"sizes":[],"adds":[],"chips":[{"k":"Spice level","v":["Regular","Extra spicy"]}]},"th":{"sizes":[],"adds":[],"chips":[{"k":"ระดับความเผ็ด","v":["เผ็ดปกติ","เผ็ดมาก"]}]}},"chef":false,"alg":[],"photo":"photos/N003.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":true,"soon":false,"mktText":""},{"id":"M014","cat":"Wingstop","order":1,"name":{"en":"Hot & Spicy Northern Wings","th":"ปีกไก่เบรคแตกสไตล์เหนือ"},"price":245,"ing":{"en":["Brined Chicken Wings (24 Hours)","Thai Sichuan Pepper Seasoning"],"th":["ปีกไก่หมักน้ำเกลือ 24 ชั่วโมง","ผงปรุงรสมะแขว่น"]},"opt":{"en":{"sizes":[["6 pcs",245],["12 pcs",450],["18 pcs",675]],"adds":[],"chips":[{"k":"Spice level","v":["Regular","Extra spicy"]}]},"th":{"sizes":[["6 ชิ้น",245],["12 ชิ้น",450],["18 ชิ้น",675]],"adds":[],"chips":[{"k":"ระดับความเผ็ด","v":["เผ็ดปกติ","เผ็ดมาก"]}]}},"chef":false,"alg":["G"],"photo":"photos/M014.webp","photoMode":"photo","promo":false,"hot":true,"incomplete":false,"soon":false,"mktText":""},{"id":"M015","cat":"Wingstop","order":2,"name":{"en":"Cheesy Wings Yogurt Dip","th":"ปีกไก่ชีสซี่โยเกิร์ตดิป"},"price":270,"ing":{"en":["Brined Chicken Wings (24 Hours)","Cheddar Cheese Seasoning","Yogurt Cream Cheese Dip"],"th":["ปีกไก่หมักน้ำเกลือ 24 ชั่วโมง","ผงชีสเชดดาร์","ดิปโยเกิร์ตครีมชีส"]},"opt":{"en":{"sizes":[["6 pcs",270],["12 pcs",520],["18 pcs",770]],"adds":[],"chips":[]},"th":{"sizes":[["6 ชิ้น",270],["12 ชิ้น",520],["18 ชิ้น",770]],"adds":[],"chips":[]}},"chef":false,"alg":["D","G"],"photo":"photos/M015.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M016","cat":"Wingstop","order":3,"name":{"en":"Classic Buffalo Wings","th":"ปีกไก่บัฟฟาโล่สูตรดั้งเดิม"},"price":300,"ing":{"en":["Brined Chicken Wings (24 Hours)","Homemade Buffalo Sauce","Blue Cheese Dip"],"th":["ปีกไก่หมักน้ำเกลือ 24 ชั่วโมง","ซอสบัฟฟาโล่ทำเอง","ดิปบลูชีส"]},"opt":{"en":{"sizes":[["6 pcs",300],["12 pcs",580],["18 pcs",860]],"adds":[],"chips":[{"k":"Spice level","v":["Regular","Extra spicy"]}]},"th":{"sizes":[["6 ชิ้น",300],["12 ชิ้น",580],["18 ชิ้น",860]],"adds":[],"chips":[{"k":"ระดับความเผ็ด","v":["เผ็ดปกติ","เผ็ดมาก"]}]}},"chef":false,"alg":["D","G"],"photo":"photos/M016.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M018","cat":"Sharing","order":1,"name":{"en":"Grilled Pork Sausages","th":"ไส้กรอกรวมหมู"},"price":360,"ing":{"en":["Grilled Pork Sausages","Homemade Sauerkraut","Mashed Potatoes"],"th":["ไส้กรอกหมูย่าง","ซาวเคราท์ทำเอง","มันบด"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":["D","N","G"],"photo":"photos/M018.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M019","cat":"Sharing","order":2,"name":{"en":"Grilled Wagyu Hanger with Jaew Sauce","th":"เนื้อแฮงเกอร์วากิวย่างจิ้มแจ่ว"},"price":650,"ing":{"en":["Hanger Wagyu","Grilled Vegetable","Bitter Jaew Sauce"],"th":["เนื้อแฮงเกอร์วากิว","ผักย่าง","แจ่วขม"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[{"k":"Doneness","v":["Rare","Medium Rare","Medium"]}]},"th":{"sizes":[],"adds":[],"chips":[{"k":"ระดับความสุก","v":["Rare","Medium Rare","Medium"]}]}},"chef":false,"alg":["S"],"photo":"photos/M019.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"N004","cat":"Sharing","order":3,"name":{"en":"Wagyu Hanger 12 Second","th":"เนื้อแฮงเกอร์วากิว 12 วิ"},"price":650,"ing":{"en":[],"th":[]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":[],"photo":"photos/N004.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":true,"soon":false,"mktText":""},{"id":"M021","cat":"Sharing","order":4,"name":{"en":"Grilled Pork Neck with Esan Spicy Sauce","th":"คอหมูย่างจิ้มแจ่ว"},"price":230,"ing":{"en":["Marinated Pork Neck","Grilled Vegetables","Tamarind Spicy Sauce (Jaew)"],"th":["คอหมูหมัก","ผักย่าง","แจ่วมะขาม"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":["S","D"],"photo":null,"photoMode":"placeholder","promo":false,"hot":true,"incomplete":false,"soon":false,"mktText":""},{"id":"N006","cat":"Sharing","order":6,"name":{"en":"Old School Stir-Fried Instant Noodle","th":"ผัดมาม่าหลังโรงเรียน"},"price":260,"ing":{"en":[],"th":[]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":[],"photo":"photos/N006.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":true,"soon":false,"mktText":""},{"id":"N007","cat":"Sharing","order":7,"name":{"en":"Salted Egg Fire Bloom","th":"พริกหนุ่มดอง + กะหล่ำดอกผงไข่เค็ม"},"price":205,"ing":{"en":[],"th":[]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":[],"photo":"photos/N007.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":true,"soon":false,"mktText":""},{"id":"M022","cat":"Sharing","order":8,"name":{"en":"Mixed Fries","th":"มิกซ์ฟราย"},"price":250,"ing":{"en":["French Fries","Sweet Potato Fries","Onion Rings","Orinji Pop","Ketchup","Sriracha Mayo","Thousand Island Sauce"],"th":["เฟรนช์ฟรายส์","มันหวานทอด","หอมใหญ่ทอด","เห็ดออรินจิทอด","ซอสมะเขือเทศ","ซอสศรีราชามาโย","ซอสเทาซันไอส์แลนด์"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":["D","G","V"],"photo":"photos/M022.webp","photoMode":"photo","promo":false,"hot":true,"incomplete":false,"soon":false,"mktText":""},{"id":"M023","cat":"Sharing","order":9,"name":{"en":"Loaded Nachos","th":"โหลดนาโช่"},"price":320,"ing":{"en":["Corn Chip","Guacamole","Pico de Gallo","Cheese Sauce","Sour Cream"],"th":["แผ่นข้าวโพดทอด","กัวคาโมเล่","ปิโก เดอ กาโย","ซอสชีส","ซาวร์ครีม"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[{"k":"Sauce","v":["On the side","Poured on top"]}]},"th":{"sizes":[],"adds":[],"chips":[{"k":"ซอส","v":["แยก","ราดเลย"]}]}},"chef":false,"alg":["D","G","V"],"photo":"photos/M023.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M024","cat":"Sharing","order":10,"name":{"en":"Chicken Tinga Quesadilla","th":"เคซาดิญ่าไก่ทิงก้า"},"price":290,"ing":{"en":["Chicken Stew Mexican Style","Melt Mix Cheese","Flour Tortilla","Pico de Gallo & Sour Cream"],"th":["ไก่ตุ๋นสไตล์เม็กซิกัน","ชีสรวมละลาย","แป้งตอร์ติญ่า","ปิโก เดอ กาโย & ซาวร์ครีม"]},"opt":{"en":{"sizes":[],"adds":[["Add guacamole",70]],"chips":[]},"th":{"sizes":[],"adds":[["เพิ่ม Guacamole",70]],"chips":[]}},"chef":false,"alg":["D","N","G"],"photo":"photos/M024.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M026","cat":"Sharing","order":11,"name":{"en":"Corn Chips & Salsa","th":"คอร์นชิปกับซัลซ่า"},"price":175,"ing":{"en":["Corn Chips","Pico de Gallo","Red Salsa"],"th":["แผ่นข้าวโพดทอด","ปิโก เดอ กาโย","ซัลซ่าแดง"]},"opt":{"en":{"sizes":[],"adds":[["Add guacamole",70]],"chips":[]},"th":{"sizes":[],"adds":[["เพิ่ม Guacamole",70]],"chips":[]}},"chef":false,"alg":["G","V"],"photo":"photos/M026.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M028","cat":"A La Carte","order":1,"name":{"en":"Pasta Alfredo With Grilled Japanese Mushroom","th":"พาสต้าอัลเฟรโด้เห็ดญี่ปุ่น"},"price":265,"ing":{"en":["Mixed Grilled Japanese Mushrooms","Homemade Alfredo Cream Sauce"],"th":["เห็ดญี่ปุ่นย่างรวม","ซอสครีมอัลเฟรโด้ทำเอง"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[{"k":"Pasta","v":["Spaghetti","Fettuccine"]}]},"th":{"sizes":[],"adds":[],"chips":[{"k":"เส้น","v":["Spaghetti","Fettuccine"]}]}},"chef":true,"alg":["D","G","V"],"photo":"photos/M028.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M029","cat":"A La Carte","order":2,"name":{"en":"Pasta A.O.P. Bacon","th":"พาสต้าพริกแห้งเบคอน"},"price":250,"ing":{"en":["Parmigiano Reggiano Cheese","Crispy Garlic & Chili","Bacon"],"th":["ชีสพาร์มิจาโน เรจจาโน","กระเทียมและพริกทอดกรอบ","เบคอน"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[{"k":"Pasta","v":["Spaghetti","Angel Hair"]},{"k":"Spice level","v":["Regular","Extra spicy"]}]},"th":{"sizes":[],"adds":[],"chips":[{"k":"เส้น","v":["Spaghetti","Angel Hair"]},{"k":"ระดับความเผ็ด","v":["เผ็ดปกติ","เผ็ดมาก"]}]}},"chef":false,"alg":["D","N","G"],"photo":"photos/M029.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M030","cat":"A La Carte","order":3,"name":{"en":"Pasta Carbonara","th":"พาสต้าคาร์โบนารา"},"price":240,"ing":{"en":["Bacon","Parmigiano Reggiano Cheese","Crispy Bacon","Egg Yolk"],"th":["เบคอน","ชีสพาร์มิจาโน เรจจาโน","เบคอนกรอบ","ไข่แดง"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[{"k":"Pasta","v":["Spaghetti","Fettuccine"]}]},"th":{"sizes":[],"adds":[],"chips":[{"k":"เส้น","v":["Spaghetti","Fettuccine"]}]}},"chef":false,"alg":["D","G"],"photo":"photos/M030.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"N008","cat":"A La Carte","order":4,"name":{"en":"Fukuoka Carbonara","th":"คาร์โบนารา เมนไทโกะ"},"price":285,"ing":{"en":[],"th":[]},"opt":{"en":{"sizes":[],"adds":[],"chips":[{"k":"Pasta","v":["Spaghetti","Fettuccine"]}]},"th":{"sizes":[],"adds":[],"chips":[{"k":"เส้น","v":["Spaghetti","Fettuccine"]}]}},"chef":false,"alg":[],"photo":"photos/N008.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":true,"soon":false,"mktText":""},{"id":"M032","cat":"A La Carte","order":5,"name":{"en":"Chicken Orange Sauce with Rice & Onsen Egg","th":"ข้าวไก่ซอสส้มไข่ต้ม 63.5 องศา"},"price":180,"ing":{"en":["Crispy Chicken","63.5 Soft-Boiled Egg","Orange Shoyu Sauce"],"th":["ไก่ทอดกรอบ","ไข่ต้ม 63.5 องศา","ซอสโชยุส้ม"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":["D","N","G"],"photo":"photos/M032.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M033","cat":"A La Carte","order":6,"name":{"en":"Pork Fat Fried Rice with Grilled Pork Neck","th":"ข้าวผัดกากหมูหน้าคอหมูย่าง"},"price":195,"ing":{"en":["Marinated Pork Neck Sous Vide","Pork Fat Fried Rice Thai Style","Tamarind Spicy Sauce (Jaew)"],"th":["คอหมูหมักซูวี","ข้าวผัดกากหมูสไตล์ไทย","แจ่วมะขาม"]},"opt":{"en":{"sizes":[],"adds":[["Add onsen egg",20]],"chips":[]},"th":{"sizes":[],"adds":[["เพิ่มไข่ออนเซ็น",20]],"chips":[]}},"chef":false,"alg":["S","G"],"photo":"photos/M033.webp","photoMode":"photo","promo":false,"hot":true,"incomplete":false,"soon":false,"mktText":""},{"id":"M034","cat":"A La Carte","order":7,"name":{"en":"Beef Fat Fried Rice With Wagyu Hanger Cut","th":"ข้าวผัดมันเนื้อสไตล์ญี่ปุ่น"},"price":425,"ing":{"en":["Beef Hanger Wagyu Cut","Beef Fat Fried Rice Japanese Style","Signature Fish Sauce"],"th":["เนื้อแฮงเกอร์วากิว","ข้าวผัดมันเนื้อสไตล์ญี่ปุ่น","น้ำปลาสูตรซิกเนเจอร์"]},"opt":{"en":{"sizes":[],"adds":[["Add onsen egg",20]],"chips":[{"k":"Doneness","v":["Rare","Medium Rare","Medium"]}]},"th":{"sizes":[],"adds":[["เพิ่มไข่ออนเซ็น",20]],"chips":[{"k":"ระดับความสุก","v":["Rare","Medium Rare","Medium"]}]}},"chef":true,"alg":["D","N","G"],"photo":"photos/M034.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M035","cat":"Side Dish","order":2,"name":{"en":"Roast Vegetables Fish Sauce","th":"ผักย่างหัวน้ำปลา"},"price":100,"ing":{"en":["Roasted Carrot","Pumpkin","Zucchini","Tomato","Orinji Mushroom","Bell Pepper","Spring Onion"],"th":["แครอทย่าง","ฟักทอง","ซูกินี","มะเขือเทศ","เห็ดออรินจิ","พริกหวาน","ต้นหอม"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":["S"],"photo":null,"photoMode":"placeholder","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"N009","cat":"Side Dish","order":3,"name":{"en":"Guacamole (Avocado from Tak)","th":"กัวคาโมเล่อะโวคาโดจังหวัดตาก"},"price":70,"ing":{"en":["*** No Chip ***"],"th":["*** ไม่มีแผ่นข้าวโพด ***"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":[],"photo":null,"photoMode":"placeholder","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M038","cat":"Side Dish","order":4,"name":{"en":"Surin Jasmine Rice","th":"ข้าวหอมมะลิสุรินทร์"},"price":20,"ing":{"en":[],"th":[]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":[],"photo":"photos/M038.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M040","cat":"Dessert","order":1,"name":{"en":"Passion Creme Brulee","th":"เสาวรสเครมบรูเล"},"price":130,"ing":{"en":["Rich crème brûlée infused with tangy passionfruit curd"],"th":["ครีมบรูเลเนื้อเข้มข้น ผสมเคิร์ดเสาวรสรสเปรี้ยว"]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":true,"alg":["D","V"],"photo":"photos/M040.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"F002","cat":"Dessert","order":2,"name":{"en":"Apple Strudel with Coconut Cream","th":"แอปเปิ้ลสตูว์เดอร์ครีมกะทิ"},"price":165,"ing":{"en":[],"th":[]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":[],"photo":"photos/F002.webp","photoMode":"photo","promo":false,"hot":false,"incomplete":true,"soon":false,"mktText":""},{"id":"M041","cat":"Beverage","order":1,"name":{"en":"Water","th":"น้ำดื่ม"},"price":30,"ing":{"en":[],"th":[]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":[],"photo":null,"photoMode":"placeholder","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M042","cat":"Beverage","order":2,"name":{"en":"Coke / Coke Zero / Sprite","th":"โค้ก / โค้ก ซีโร่ / สไปรท์"},"price":40,"ing":{"en":[],"th":[]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":[],"photo":null,"photoMode":"placeholder","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M043","cat":"Beverage","order":3,"name":{"en":"Soda Water","th":"โซดา"},"price":50,"ing":{"en":[],"th":[]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":[],"photo":null,"photoMode":"placeholder","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"N010","cat":"Beverage","order":4,"name":{"en":"Soda with Lemon","th":"โซดาใส่มะนาว"},"price":70,"ing":{"en":[],"th":[]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":[],"photo":null,"photoMode":"placeholder","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"N011","cat":"Beverage","order":5,"name":{"en":"Lychee Iced Tea","th":"ชาลิ้นจี่เย็น"},"price":130,"ing":{"en":[],"th":[]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":[],"photo":null,"photoMode":"placeholder","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M045","cat":"Beverage","order":6,"name":{"en":"Fruit Punch","th":"น้ำพันช์"},"price":130,"ing":{"en":[],"th":[]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":[],"photo":null,"photoMode":"placeholder","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"N012","cat":"Beverage","order":7,"name":{"en":"Ice Bucket","th":"ถังน้ำแข็ง"},"price":30,"ing":{"en":[],"th":[]},"opt":{"en":{"sizes":[["Small bucket",30],["Large bucket",120]],"adds":[],"chips":[]},"th":{"sizes":[["ถังเล็ก",30],["ถังใหญ่",120]],"adds":[],"chips":[]}},"chef":false,"alg":[],"photo":null,"photoMode":"none","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""},{"id":"M047","cat":"Beverage","order":8,"name":{"en":"Corkage Fee","th":"ค่าเปิดขวด"},"price":400,"ing":{"en":[],"th":[]},"opt":{"en":{"sizes":[],"adds":[],"chips":[]},"th":{"sizes":[],"adds":[],"chips":[]}},"chef":false,"alg":[],"photo":null,"photoMode":"none","promo":false,"hot":false,"incomplete":false,"soon":false,"mktText":""}]};
+var L="th";
+try{var s=localStorage.getItem("plato_lang");if(s==="en"||s==="th")L=s;}catch(e){}
+
+var UI={
+ big:["หิวยัง?","Hungry yet?"],hot:["เมนูฮิต","HOT Menu"],promo:["โปรโมชั่น","Promotion"],
+ from:["เริ่ม","from"],soonItem:["ข้อมูลส่วนประกอบกำลังอัปเดต","Details coming soon"],soonPromo:["รายละเอียดเร็วๆ นี้","Details coming soon"],
+ photoSoon:["ภาพเร็วๆ นี้","Photo soon"],allergy:["แพ้อาหาร กรุณาแจ้งพนักงานก่อนสั่ง","Allergies? Please tell our staff before ordering."],
+ legend:["ป้ายสารก่อภูมิแพ้","Allergen labels"],chef:["เมนูแนะนำจากเชฟ","Chef's Recommendation"],
+ story:["เรื่องราวของร้าน","Our Story"],storyNote:["เนื้อหารอปรับ","Content coming soon"],
+ price:["ราคารวมทุกอย่างแล้ว","All prices are all-inclusive"],hours:["เปิดทุกวัน 17:00–24:00","Open daily 17:00–24:00"],
+ contact:["ติดต่อ","Contact"],close:["ปิด","Close"]
+};
+var PILL={S:["อาหารทะเล","Seafoods"],D:["นม","Dairy"],N:["ถั่ว","Nut"],G:["กลูเตน","Gluten"],V:["มังสวิรัติ","Vegetarian"]};
+var BAR=[["#F0BB35"],["#A9D0E6"],["#A9D8DC"],["#F4A6A6"]];
+var HOTCOL="#F26A1B",PROMOCOL="#04818A";
+function T(a){return a[L==="th"?0:1]}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function money(n){return Number(n).toLocaleString("en-US")}
+function nm(i){return i.name[L]}
+
+function ph(idx){return '<span class="ph v'+(idx%3)+'"><span class="pl">'+esc(T(UI.photoSoon))+'</span></span>'}
+function pic(i,idx,withBadge){
+  var inner=i.photoMode==="photo"?'<img src="'+i.photo+'" alt="'+esc(nm(i))+'" loading="lazy" decoding="async">':ph(idx);
+  var b="";
+  if(withBadge){
+    if(i.promo)b+='<b style="--bc:'+PROMOCOL+'">PROMOTION</b>';
+    else if(i.hot)b+='<b style="--bc:'+HOTCOL+'">HOT</b>';
+  }
+  return '<span class="pic">'+inner+(b?'<span class="bdg">'+b+'</span>':"")+'</span>';
+}
+function ptab(o,small){
+  if(!o.sizes.length&&!o.adds.length)return "";
+  return '<span class="ptab">'+o.sizes.map(function(s){return '<span class="r"><span>'+esc(s[0])+'</span><i></i><b>'+money(s[1])+'</b></span>'}).join("")
+   +o.adds.map(function(a){return '<span class="r add"><span>'+esc(a[0])+'</span><i></i><b>+'+money(a[1])+'</b></span>'}).join("")+'</span>';
+}
+function chips(o){
+  return o.chips.map(function(c){return '<span class="chips">'+(c.k?'<span class="chip k">'+esc(c.k)+'</span>':"")+c.v.map(function(v){return '<span class="chip">'+esc(v)+'</span>'}).join("")+'</span>'}).join("");
+}
+function ingr(i){var a=i.ing[L];return a.length?'<span class="ing">'+a.map(function(x){return '<span>'+esc(x)+'</span>'}).join("")+'</span>':""}
+function allergen(i){
+  if(i.promo)return "";
+  if(i.incomplete)return '<span class="soon">'+esc(T(UI.soonItem))+'</span>';
+  return i.alg.length?'<span class="pills">'+i.alg.map(function(k){return '<span class="pill '+k+'">'+esc(T(PILL[k]))+'</span>'}).join("")+'</span>':"";
+}
+function priceBlock(i){
+  var o=i.opt[L];
+  return o.sizes.length?'<span class="from">'+esc(T(UI.from))+'</span>'+money(i.price):money(i.price);
+}
+function cardHtml(i,n,hero,idx){
+  var o=i.opt[L];
+  return '<button type="button" class="card'+(hero?' hero':'')+'" id="c-'+i.id+'" data-id="'+i.id+'">'+pic(i,idx,true)
+   +'<span class="mi"><span class="no">'+n+'</span><span class="nm">'+esc(nm(i))+(i.chef?'<img class="chef" src="chef.png" alt="'+esc(T(UI.chef))+'">':"")+'</span><span class="pr">'+priceBlock(i)+'</span>'
+   +'<span class="rest">'+ingr(i)+ptab(o)+chips(o)+allergen(i)+'</span></span></button>';
+}
+
+var byId={};
+function render(){
+  document.documentElement.lang=L;
+  document.getElementById("big").textContent=T(UI.big);
+  document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===L?"true":"false")});
+  var items=DATA.items,h="",tabs=[],n=0,bi=0;
+  items.forEach(function(i){byId[i.id]=i});
+  var hots=items.filter(function(i){return i.hot&&!i.promo});
+  if(hots.length){
+    tabs.push(["hot",T(UI.hot)]);
+    h+='<section id="s-hot"><div class="sec"><div class="st" style="--bar:'+BAR[0][0]+'"><b>'+esc(T(UI.hot))+'</b></div></div><div class="hot">'
+     +hots.map(function(i,k){return '<button type="button" class="hc" data-go="'+i.id+'">'+pic(i,k,true)+'<span class="nm">'+esc(nm(i))+'</span><span class="pr">'+money(i.price)+'</span></button>'}).join("")+'</div></section>';
+  }
+  DATA.categories.forEach(function(cat){
+    var list=items.filter(function(i){return i.cat===cat});
+    if(cat==="Promotion"){
+      tabs.push(["promo",T(UI.promo)]);
+      h+='<section id="s-promo"><div class="sec"><div class="st" style="--bar:'+BAR[1][0]+'"><b>'+esc(T(UI.promo))+'</b></div></div><div class="promo">'
+       +list.map(function(i,k){return '<button type="button" class="pc" data-id="'+i.id+'">'+pic(i,k,true)+'<span class="pb"><span class="pn">'+esc(nm(i))+'</span><span class="pp">'+money(i.price)+'</span><span class="ps">'+esc(i.mktText||T(UI.soonPromo))+'</span></span></button>'}).join("")+'</div></section>';
+      return;
+    }
+    var sid="s-"+cat.replace(/[^A-Za-z0-9]+/g,"-");
+    tabs.push([sid.slice(2),cat]);
+    var bar=BAR[(DATA.categories.indexOf(cat))%4][0];
+    h+='<section id="'+sid+'"><div class="sec"><div class="st" style="--bar:'+bar+'"><b>'+esc(cat)+'</b></div>';
+    if(cat==="Beverage"){
+      h+='<div class="bev">'+list.map(function(i){var o=i.opt[L];return '<div class="bv" data-id="'+i.id+'"><div class="top"><span>'+esc(nm(i))+'</span><i></i><span>'+(o.sizes.length?'<small>'+esc(T(UI.from))+' </small>':"")+money(i.price)+'</span></div>'+ptab(o)+chips(o)+'</div>'}).join("")+'</div></div></section>';
+      return;
+    }
+    var hi=list.findIndex(function(i){return i.chef});if(hi<0)hi=0;
+    var ordered=[list[hi]].concat(list.filter(function(_,k){return k!==hi}));
+    // numbering follows the menu order (sheet order), the hero card is only moved to the top visually
+    var num={};list.forEach(function(i){num[i.id]=++n});
+    h+='<div class="bento">'+ordered.map(function(i,k){return cardHtml(i,num[i.id],k===0,bi++)}).join("")+'</div></div></section>';
+  });
+  if(SHOW_STORY)h+='<section id="s-story"><div class="sec"><div class="story"><h3>'+esc(T(UI.story))+'</h3><p>'+esc(T(UI.storyNote))+'</p></div></div></section>';
+  document.getElementById("app").innerHTML=h;
+  document.getElementById("tabs").innerHTML=tabs.map(function(t){return '<a href="#s-'+t[0]+'" data-t="'+t[0]+'">'+esc(t[1])+'</a>'}).join("");
+  var f='<div><h4>'+esc(T(UI.legend))+'</h4><div class="legend">'+["S","D","N","G","V"].map(function(k){return '<span class="pill '+k+'">'+esc(T(PILL[k]))+'</span>'}).join("")+'</div></div>'
+   +'<div class="chefl"><img src="chef.png" alt="'+esc(T(UI.chef))+'"><span>= '+esc(T(UI.chef))+'</span></div>'
+   +'<div class="note">'+esc(T(UI.allergy))+'</div>'
+   +'<div><h4>12 Plato Brewing</h4><div>'+esc(T(UI.hours))+'</div><div>'+esc(T(UI.price))+'</div>'
+   +'<div class="links"><a href="tel:0886395928">088-639-5928</a><a href="https://instagram.com/12plato" target="_blank" rel="noopener">IG @12plato</a><a href="https://facebook.com/12platobrewing" target="_blank" rel="noopener">FB 12platobrewing</a><a href="https://line.me/R/ti/p/@12PLATO" target="_blank" rel="noopener">LINE @12PLATO</a><a href="https://maps.app.goo.gl/szMCJEKMWSBBrQFp7" target="_blank" rel="noopener">Google Maps</a></div></div>'
+   +'<div class="ver">v'+esc(DATA.version)+'</div>';
+  document.getElementById("foot").innerHTML=f;
+  spy();
+}
+
+/* detail sheet */
+var lastFocus=null;
+function openSheet(id){
+  var i=byId[id];if(!i||i.cat==="Beverage")return;
+  var o=i.opt[L],idx=DATA.items.indexOf(i);
+  var body=pic(i,idx,true)+'<div class="in"><div class="hdr"><span class="nm">'+esc(nm(i))+(i.chef?'<img class="chef" src="chef.png" alt="'+esc(T(UI.chef))+'">':"")+'</span><span class="pr">'+priceBlock(i)+'</span></div>'
+   +(i.promo?'<span class="ing">'+esc(i.mktText||T(UI.soonPromo))+'</span>':ingr(i)+ptab(o)+chips(o)+allergen(i))+'</div>';
+  document.getElementById("sheetbody").innerHTML=body;
+  var s=document.getElementById("sheet");s.classList.add("on");s.setAttribute("aria-hidden","false");
+  document.getElementById("ov").classList.add("on");s.scrollTop=0;
+  lastFocus=document.activeElement;document.getElementById("close").focus();
+}
+function closeSheet(){
+  document.getElementById("sheet").classList.remove("on");document.getElementById("sheet").setAttribute("aria-hidden","true");
+  document.getElementById("ov").classList.remove("on");if(lastFocus&&lastFocus.focus)lastFocus.focus();
+}
+function goCard(id){
+  var el=document.getElementById("c-"+id);if(!el)return;
+  el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash");
+}
+function spy(){
+  var tabs=document.querySelectorAll("#tabs a"),cur=null,y=70;
+  document.querySelectorAll("main section").forEach(function(s){if(s.getBoundingClientRect().top<=y)cur=s.id.slice(2)});
+  if(!cur&&tabs.length)cur=tabs[0].dataset.t;
+  tabs.forEach(function(a){var on=a.dataset.t===cur;a.classList.toggle("on",on);if(on){var p=a.parentNode;p.scrollLeft=a.offsetLeft-p.clientWidth/2+a.clientWidth/2}});
+}
+document.addEventListener("click",function(e){
+  var b=e.target.closest(".lang button");if(b){L=b.dataset.l;try{localStorage.setItem("plato_lang",L)}catch(x){}render();return}
+  var g=e.target.closest("[data-go]");if(g){goCard(g.dataset.go);return}
+  var c=e.target.closest(".card,.pc");if(c){openSheet(c.dataset.id);return}
+  if(e.target.id==="ov"||e.target.id==="close")closeSheet();
+});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeSheet()});
+window.addEventListener("scroll",spy,{passive:true});
+
+function start(d){DATA=d;render()}
+if(DATA){
+  start(DATA);
+  // GitHub Pages: prefer the live menu.json so an updated Sheet export is picked up without touching index.html
+  if(location.protocol.indexOf("http")===0){fetch("menu.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&d.items&&d.items.length)start(d)}).catch(function(){})}
+}else{fetch("menu.json").then(function(r){return r.json()}).then(start)}
+</script>
+</body>
+</html>
