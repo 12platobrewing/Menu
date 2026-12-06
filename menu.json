@@ -43,6 +43,7 @@
    "alg": [],
    "photo": null,
    "photoMode": "placeholder",
+   "focus": "",
    "promo": true,
    "hot": false,
    "incomplete": false,
@@ -78,6 +79,7 @@
    "alg": [],
    "photo": null,
    "photoMode": "placeholder",
+   "focus": "",
    "promo": true,
    "hot": false,
    "incomplete": false,
@@ -85,140 +87,9 @@
    "mktText": ""
   },
   {
-   "id": "M008",
-   "cat": "12 Plato Signatures",
-   "order": 1,
-   "name": {
-    "en": "Akami Tuna Tostada",
-    "th": "ทูน่าทอสทาด้า"
-   },
-   "price": 240,
-   "ing": {
-    "en": [
-     "Akami Tuna On A Crispy Corn Chip",
-     "Mexican–Japanese Fusion Sauce",
-     "Guacamole",
-     "Tomato Caviar"
-    ],
-    "th": [
-     "ทูน่าอากามิบนแผ่นข้าวโพดกรอบ",
-     "ซอสฟิวชันเม็กซิกัน–ญี่ปุ่น",
-     "กัวคาโมเล่",
-     "คาเวียร์มะเขือเทศ"
-    ]
-   },
-   "opt": {
-    "en": {
-     "sizes": [],
-     "adds": [],
-     "chips": []
-    },
-    "th": {
-     "sizes": [],
-     "adds": [],
-     "chips": []
-    }
-   },
-   "chef": true,
-   "alg": [
-    "S",
-    "D",
-    "N"
-   ],
-   "photo": "photos/M008.webp",
-   "photoMode": "photo",
-   "promo": false,
-   "hot": false,
-   "incomplete": false,
-   "soon": false,
-   "mktText": ""
-  },
-  {
-   "id": "M001",
-   "cat": "12 Plato Signatures",
-   "order": 2,
-   "name": {
-    "en": "Calamari with Sour Crunch",
-    "th": "คารามารี่ผักกาดดองกรอบ"
-   },
-   "price": 210,
-   "ing": {
-    "en": [
-     "Crispy Squid",
-     "Deep-Fried Pickle",
-     "Tartar Sauce"
-    ],
-    "th": [
-     "ปลาหมึกทอดกรอบ",
-     "ผักกาดดองชุบแป้งทอด",
-     "ซอสทาร์ทาร์"
-    ]
-   },
-   "opt": {
-    "en": {
-     "sizes": [],
-     "adds": [],
-     "chips": []
-    },
-    "th": {
-     "sizes": [],
-     "adds": [],
-     "chips": []
-    }
-   },
-   "chef": true,
-   "alg": [
-    "S",
-    "D",
-    "G"
-   ],
-   "photo": "photos/M001.webp",
-   "photoMode": "photo",
-   "promo": false,
-   "hot": true,
-   "incomplete": false,
-   "soon": false,
-   "mktText": ""
-  },
-  {
-   "id": "N001",
-   "cat": "12 Plato Signatures",
-   "order": 3,
-   "name": {
-    "en": "Mash & Beef Bourguignon",
-    "th": "มันบด & บูกินยองเนื้อ"
-   },
-   "price": 265,
-   "ing": {
-    "en": [],
-    "th": []
-   },
-   "opt": {
-    "en": {
-     "sizes": [],
-     "adds": [],
-     "chips": []
-    },
-    "th": {
-     "sizes": [],
-     "adds": [],
-     "chips": []
-    }
-   },
-   "chef": false,
-   "alg": [],
-   "photo": "photos/N001.webp",
-   "photoMode": "photo",
-   "promo": false,
-   "hot": true,
-   "incomplete": true,
-   "soon": false,
-   "mktText": ""
-  },
-  {
    "id": "M017",
    "cat": "12 Plato Signatures",
-   "order": 4,
+   "order": 1,
    "name": {
     "en": "Mexican BBQ Ribs",
     "th": "ซี่โครงบาบีคิวสไตล์เม็กซิกัน"
@@ -267,6 +138,141 @@
    ],
    "photo": "photos/M017.webp",
    "photoMode": "photo",
+   "focus": "",
+   "promo": false,
+   "hot": false,
+   "incomplete": false,
+   "soon": false,
+   "mktText": ""
+  },
+  {
+   "id": "M001",
+   "cat": "12 Plato Signatures",
+   "order": 2,
+   "name": {
+    "en": "Calamari with Sour Crunch",
+    "th": "คารามารี่ผักกาดดองกรอบ"
+   },
+   "price": 210,
+   "ing": {
+    "en": [
+     "Crispy Squid",
+     "Deep-Fried Pickle",
+     "Tartar Sauce"
+    ],
+    "th": [
+     "ปลาหมึกทอดกรอบ",
+     "ผักกาดดองชุบแป้งทอด",
+     "ซอสทาร์ทาร์"
+    ]
+   },
+   "opt": {
+    "en": {
+     "sizes": [],
+     "adds": [],
+     "chips": []
+    },
+    "th": {
+     "sizes": [],
+     "adds": [],
+     "chips": []
+    }
+   },
+   "chef": true,
+   "alg": [
+    "S",
+    "D",
+    "G"
+   ],
+   "photo": "photos/M001.webp",
+   "photoMode": "photo",
+   "focus": "",
+   "promo": false,
+   "hot": true,
+   "incomplete": false,
+   "soon": false,
+   "mktText": ""
+  },
+  {
+   "id": "N001",
+   "cat": "12 Plato Signatures",
+   "order": 3,
+   "name": {
+    "en": "Mash & Beef Bourguignon",
+    "th": "มันบด & บูกินยองเนื้อ"
+   },
+   "price": 265,
+   "ing": {
+    "en": [],
+    "th": []
+   },
+   "opt": {
+    "en": {
+     "sizes": [],
+     "adds": [],
+     "chips": []
+    },
+    "th": {
+     "sizes": [],
+     "adds": [],
+     "chips": []
+    }
+   },
+   "chef": false,
+   "alg": [],
+   "photo": "photos/N001.webp",
+   "photoMode": "photo",
+   "focus": "",
+   "promo": false,
+   "hot": true,
+   "incomplete": true,
+   "soon": false,
+   "mktText": ""
+  },
+  {
+   "id": "M008",
+   "cat": "12 Plato Signatures",
+   "order": 4,
+   "name": {
+    "en": "Akami Tuna Tostada",
+    "th": "ทูน่าทอสทาด้า"
+   },
+   "price": 240,
+   "ing": {
+    "en": [
+     "Akami Tuna On A Crispy Corn Chip",
+     "Mexican–Japanese Fusion Sauce",
+     "Guacamole",
+     "Tomato Caviar"
+    ],
+    "th": [
+     "ทูน่าอากามิบนแผ่นข้าวโพดกรอบ",
+     "ซอสฟิวชันเม็กซิกัน–ญี่ปุ่น",
+     "กัวคาโมเล่",
+     "คาเวียร์มะเขือเทศ"
+    ]
+   },
+   "opt": {
+    "en": {
+     "sizes": [],
+     "adds": [],
+     "chips": []
+    },
+    "th": {
+     "sizes": [],
+     "adds": [],
+     "chips": []
+    }
+   },
+   "chef": true,
+   "alg": [
+    "S",
+    "D",
+    "N"
+   ],
+   "photo": "photos/M008.webp",
+   "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -330,6 +336,7 @@
    ],
    "photo": "photos/M031.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -398,6 +405,7 @@
    ],
    "photo": "photos/M027.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -446,6 +454,7 @@
    ],
    "photo": "photos/M002.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -489,6 +498,7 @@
    ],
    "photo": "photos/M003.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -536,6 +546,7 @@
    ],
    "photo": "photos/M004.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -581,6 +592,7 @@
    ],
    "photo": null,
    "photoMode": "placeholder",
+   "focus": "",
    "promo": false,
    "hot": true,
    "incomplete": false,
@@ -628,6 +640,7 @@
    ],
    "photo": "photos/M006.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": true,
    "incomplete": false,
@@ -673,6 +686,7 @@
    ],
    "photo": "photos/M007.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -720,88 +734,7 @@
    ],
    "photo": "photos/M009.webp",
    "photoMode": "photo",
-   "promo": false,
-   "hot": false,
-   "incomplete": false,
-   "soon": false,
-   "mktText": ""
-  },
-  {
-   "id": "M011",
-   "cat": "Salad",
-   "order": 1,
-   "name": {
-    "en": "Spicy Glass-Noodle / Instant Noodle Salad",
-    "th": "ยำวุ้นเส้น / มาม่า โบราณ"
-   },
-   "price": 200,
-   "ing": {
-    "en": [
-     "Kanchanaburi Glass Noodles",
-     "Shrimp Oil",
-     "Thai Spicy Dressing (Minced Pork",
-     "Squid & Shrimp)"
-    ],
-    "th": [
-     "วุ้นเส้นกาญจนบุรี",
-     "มันกุ้ง",
-     "น้ำยำรสจัด (หมูสับ",
-     "หมึก & กุ้ง)"
-    ]
-   },
-   "opt": {
-    "en": {
-     "sizes": [
-      [
-       "Minced pork",
-       200
-      ],
-      [
-       "Seafood",
-       260
-      ]
-     ],
-     "adds": [],
-     "chips": [
-      {
-       "k": "Noodles",
-       "v": [
-        "Glass noodles",
-        "Instant noodles"
-       ]
-      }
-     ]
-    },
-    "th": {
-     "sizes": [
-      [
-       "หมูสับ",
-       200
-      ],
-      [
-       "ทะเล",
-       260
-      ]
-     ],
-     "adds": [],
-     "chips": [
-      {
-       "k": "เส้น",
-       "v": [
-        "วุ้นเส้น",
-        "มาม่า"
-       ]
-      }
-     ]
-    }
-   },
-   "chef": false,
-   "alg": [
-    "S",
-    "N"
-   ],
-   "photo": "photos/M011.webp",
-   "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -811,7 +744,7 @@
   {
    "id": "M010",
    "cat": "Salad",
-   "order": 2,
+   "order": 1,
    "name": {
     "en": "Caesar Salad Salted Fish Sauce",
     "th": "ซีซาร์สลัดปลากุเลาเค็มตากใบ"
@@ -851,6 +784,74 @@
    ],
    "photo": "photos/M010.webp",
    "photoMode": "photo",
+   "focus": "50% 52%",
+   "promo": false,
+   "hot": false,
+   "incomplete": false,
+   "soon": false,
+   "mktText": ""
+  },
+  {
+   "id": "M011",
+   "cat": "Salad",
+   "order": 2,
+   "name": {
+    "en": "Spicy Glass-Noodle / Instant Noodle Salad",
+    "th": "ยำวุ้นเส้น / มาม่า โบราณ"
+   },
+   "price": 200,
+   "ing": {
+    "en": [
+     "Kanchanaburi Glass Noodles",
+     "Shrimp Oil",
+     "Thai Spicy Dressing (Minced Pork",
+     "Squid & Shrimp)"
+    ],
+    "th": [
+     "วุ้นเส้นกาญจนบุรี",
+     "มันกุ้ง",
+     "น้ำยำรสจัด (หมูสับ",
+     "หมึก & กุ้ง)"
+    ]
+   },
+   "opt": {
+    "en": {
+     "sizes": [
+      [
+       "Minced pork",
+       200
+      ],
+      [
+       "Seafood",
+       260
+      ]
+     ],
+     "adds": [],
+     "chips": []
+    },
+    "th": {
+     "sizes": [
+      [
+       "หมูสับ",
+       200
+      ],
+      [
+       "ทะเล",
+       260
+      ]
+     ],
+     "adds": [],
+     "chips": []
+    }
+   },
+   "chef": false,
+   "alg": [
+    "S",
+    "N"
+   ],
+   "photo": "photos/M011.webp",
+   "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -898,6 +899,7 @@
    ],
    "photo": "photos/M012.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -949,6 +951,7 @@
    "alg": [],
    "photo": "photos/N002.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": true,
@@ -1000,6 +1003,7 @@
    "alg": [],
    "photo": "photos/N003.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": true,
@@ -1085,6 +1089,7 @@
    ],
    "photo": "photos/M014.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": true,
    "incomplete": false,
@@ -1157,6 +1162,7 @@
    ],
    "photo": "photos/M015.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -1245,6 +1251,7 @@
    ],
    "photo": "photos/M016.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -1292,6 +1299,7 @@
    ],
    "photo": "photos/M018.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -1355,6 +1363,7 @@
    ],
    "photo": "photos/M019.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -1390,6 +1399,7 @@
    "alg": [],
    "photo": "photos/N004.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": true,
@@ -1436,6 +1446,7 @@
    ],
    "photo": null,
    "photoMode": "placeholder",
+   "focus": "",
    "promo": false,
    "hot": true,
    "incomplete": false,
@@ -1471,6 +1482,7 @@
    "alg": [],
    "photo": "photos/N006.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": true,
@@ -1506,6 +1518,7 @@
    "alg": [],
    "photo": "photos/N007.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": true,
@@ -1561,6 +1574,7 @@
    ],
    "photo": "photos/M022.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": true,
    "incomplete": false,
@@ -1628,6 +1642,7 @@
    ],
    "photo": "photos/M023.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -1687,6 +1702,7 @@
    ],
    "photo": "photos/M024.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -1743,6 +1759,7 @@
    ],
    "photo": "photos/M026.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -1804,6 +1821,7 @@
    ],
    "photo": "photos/M028.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -1881,6 +1899,7 @@
    ],
    "photo": "photos/M029.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -1945,6 +1964,7 @@
    ],
    "photo": "photos/M030.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -1996,6 +2016,7 @@
    "alg": [],
    "photo": "photos/N008.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": true,
@@ -2043,6 +2064,7 @@
    ],
    "photo": "photos/M032.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -2099,6 +2121,7 @@
    ],
    "photo": "photos/M033.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": true,
    "incomplete": false,
@@ -2174,6 +2197,7 @@
    ],
    "photo": "photos/M034.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -2227,6 +2251,7 @@
    ],
    "photo": null,
    "photoMode": "placeholder",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -2266,6 +2291,7 @@
    "alg": [],
    "photo": null,
    "photoMode": "placeholder",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -2301,6 +2327,7 @@
    "alg": [],
    "photo": "photos/M038.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -2343,6 +2370,7 @@
    ],
    "photo": "photos/M040.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -2378,6 +2406,7 @@
    "alg": [],
    "photo": "photos/F002.webp",
    "photoMode": "photo",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": true,
@@ -2413,6 +2442,7 @@
    "alg": [],
    "photo": null,
    "photoMode": "placeholder",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -2448,6 +2478,7 @@
    "alg": [],
    "photo": null,
    "photoMode": "placeholder",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -2483,6 +2514,7 @@
    "alg": [],
    "photo": null,
    "photoMode": "placeholder",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -2518,6 +2550,7 @@
    "alg": [],
    "photo": null,
    "photoMode": "placeholder",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -2553,6 +2586,7 @@
    "alg": [],
    "photo": null,
    "photoMode": "placeholder",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -2588,6 +2622,7 @@
    "alg": [],
    "photo": null,
    "photoMode": "placeholder",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -2641,6 +2676,7 @@
    "alg": [],
    "photo": null,
    "photoMode": "none",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -2676,6 +2712,7 @@
    "alg": [],
    "photo": null,
    "photoMode": "none",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
