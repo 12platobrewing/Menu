@@ -784,7 +784,7 @@
    ],
    "photo": "photos/M010.webp",
    "photoMode": "photo",
-   "focus": "50% 52%",
+   "focus": "",
    "promo": false,
    "hot": false,
    "incomplete": false,
@@ -796,8 +796,8 @@
    "cat": "Salad",
    "order": 2,
    "name": {
-    "en": "Spicy Glass-Noodle / Instant Noodle Salad",
-    "th": "ยำวุ้นเส้น / มาม่า โบราณ"
+    "en": "Spicy Glass-Noodle Salad",
+    "th": "ยำวุ้นเส้นโบราณ"
    },
    "price": 200,
    "ing": {
