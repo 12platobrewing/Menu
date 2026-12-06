@@ -1,6 +1,6 @@
 {
  "version": "1.0.1",
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "categories": [
   "Promotion",
   "12 Plato Signatures",
@@ -41,14 +41,78 @@
    },
    "chef": false,
    "alg": [],
-   "photo": null,
-   "photoMode": "placeholder",
+   "photo": "photos/P004.webp",
+   "photoMode": "photo",
    "focus": "",
    "promo": true,
    "hot": false,
    "incomplete": false,
-   "soon": true,
-   "mktText": ""
+   "soon": false,
+   "camp": {
+    "th": {
+     "title": "มาสองคน กล้าเคลียร์ให้ครบ 4 สเต็ปไหม?",
+     "lede": "ตั้งแต่ของทานเล่นยันเบียร์แก้วใหญ่ สั่งชุดเดียวจบ นั่งคุยกันยาวๆ ไม่ต้องเถียงกันว่าจะสั่งอะไรดี",
+     "steps": [
+      {
+       "h": "STEP 1 · ของทานเล่น 1 จาน",
+       "lines": [
+        "ทูน่าทอสทาด้า / ไก่ย่างขมิ้นกับต้นหอมญี่ปุ่น 4 ไม้ / พริกหนุ่มดองกะหล่ำดอกผงไข่เค็ม / กุ้งสะดุ้งน้ำปลา"
+       ]
+      },
+      {
+       "h": "STEP 2 · สลัดหรือยำ 1 จาน",
+       "lines": [
+        "สลัดเต้าหู้อะโวคาโด / เห่าดงคอหมูย่าง / ยำวุ้นเส้นทะเล"
+       ]
+      },
+      {
+       "h": "STEP 3 · จานหลัก 1 จาน",
+       "lines": [
+        "พาสต้าคาโบนาร่า / พาสต้าทะเลมารินาร่าครีม / ผัดมาม่าหลังโรงเรียนจัมโบ้"
+       ]
+      },
+      {
+       "h": "STEP 4 · เครื่องดื่ม 2 แก้ว (แก้วใหญ่ 473 ml.)",
+       "lines": [
+        "เลือกได้ทุกเมนู ยกเว้น Mead, Cider และสินค้านำเข้าทุกรายการ"
+       ]
+      }
+     ],
+     "summary": "ทั้งชุด 1,414 บาท · เลือกเมนูแต่ละสเต็ปแล้วบอกพนักงานได้เลย"
+    },
+    "en": {
+     "title": "Two of you. Four steps. Can you clear the table?",
+     "lede": "From snacks to big glasses of beer, one order covers the whole night — no more arguing over what to get.",
+     "steps": [
+      {
+       "h": "STEP 1 · Pick 1 starter",
+       "lines": [
+        "Akami Tuna Tostada / Turmeric Grilled Chicken with Japanese Scallion (4 skewers) / Pickled Green Chili & Cauliflower with Salted Egg / Seared Shrimp with Fish Sauce"
+       ]
+      },
+      {
+       "h": "STEP 2 · Pick 1 salad",
+       "lines": [
+        "Tofu Salad with Avocado / Spicy Grilled Pork Neck Salad / Seafood Glass Noodle Salad"
+       ]
+      },
+      {
+       "h": "STEP 3 · Pick 1 main",
+       "lines": [
+        "Pasta Carbonara / Pasta Frutti di Mare / Old School Stir-Fried Instant Noodle (Jumbo)"
+       ]
+      },
+      {
+       "h": "STEP 4 · 2 drinks (large glass, 473 ml)",
+       "lines": [
+        "Any drink on the menu except Mead, Cider and all imported products."
+       ]
+      }
+     ],
+     "summary": "1,414 THB for the whole set · Just tell our staff your pick for each step."
+    }
+   },
+   "poster": "photos/P004_l.webp"
   },
   {
    "id": "P005",
@@ -77,14 +141,54 @@
    },
    "chef": false,
    "alg": [],
-   "photo": null,
-   "photoMode": "placeholder",
+   "photo": "photos/P005.webp",
+   "photoMode": "photo",
    "focus": "",
    "promo": true,
    "hot": false,
    "incomplete": false,
-   "soon": true,
-   "mktText": ""
+   "soon": false,
+   "camp": {
+    "th": {
+     "title": "มาคนเดียวก็ฟินได้ เบียร์แก้วใหญ่ + กับแก้ม 1 จาน จบที่ 390",
+     "lede": "เลิกงานแล้วแวะมานั่งคนเดียว ไม่ต้องรอใคร ไม่ต้องคิดเยอะ จับคู่สุดฟินได้เลย",
+     "steps": [
+      {
+       "h": "STEP 1 · เครื่องดื่ม 1 แก้ว (แก้วใหญ่ 473 ml.)",
+       "lines": [
+        "เลือกได้ทุกเมนู ยกเว้น Mead, Fruited Sour, Cider และสินค้านำเข้าทุกรายการ"
+       ]
+      },
+      {
+       "h": "STEP 2 · อาหาร 1 จาน (Half Size)",
+       "lines": [
+        "คอร์นชิปกับซัลซ่า / มันหวาน ซอสศรีราชามาโย / ปีกไก่เบรคแตกสไตล์เหนือ 3 ชิ้น / ไก่ทอดคาราเกะ สไตล์หาดใหญ่ / เฟรนช์ฟรายส์ ซอสเมนไทโกะ"
+       ]
+      }
+     ],
+     "summary": "ทั้งชุด 390 บาท · บอกพนักงานว่าเอาเบียร์ตัวไหนกับจานไหนได้เลย"
+    },
+    "en": {
+     "title": "Flying solo? A big beer + 1 snack, all for 390.",
+     "lede": "Drop by after work, no need to wait for anyone. Just pick your perfect pair.",
+     "steps": [
+      {
+       "h": "STEP 1 · 1 drink (large glass, 473 ml)",
+       "lines": [
+        "Any drink on the menu except Mead, Fruited Sour, Cider and all imported products."
+       ]
+      },
+      {
+       "h": "STEP 2 · 1 dish (half size)",
+       "lines": [
+        "Corn Chips & Salsa / Sweet Potato Fries with Sriracha Mayo / Hot & Spicy Northern Wings (3 pcs) / Hat Yai Karaage / Mentaiko Fries"
+       ]
+      }
+     ],
+     "summary": "390 THB for the whole set · Just tell our staff which beer and which dish."
+    }
+   },
+   "poster": "photos/P005_l.webp"
   },
   {
    "id": "M017",
@@ -143,7 +247,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M001",
@@ -191,7 +296,8 @@
    "hot": true,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "N001",
@@ -227,7 +333,8 @@
    "hot": true,
    "incomplete": true,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M008",
@@ -277,7 +384,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M031",
@@ -341,7 +449,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M027",
@@ -410,7 +519,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M002",
@@ -459,7 +569,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M003",
@@ -503,7 +614,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M004",
@@ -551,7 +663,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M005",
@@ -597,7 +710,8 @@
    "hot": true,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M006",
@@ -645,7 +759,8 @@
    "hot": true,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M007",
@@ -691,7 +806,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M009",
@@ -739,7 +855,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M010",
@@ -789,7 +906,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M011",
@@ -856,7 +974,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M012",
@@ -904,7 +1023,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "N002",
@@ -956,7 +1076,8 @@
    "hot": false,
    "incomplete": true,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "N003",
@@ -1008,7 +1129,8 @@
    "hot": false,
    "incomplete": true,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M014",
@@ -1094,7 +1216,8 @@
    "hot": true,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M015",
@@ -1167,7 +1290,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M016",
@@ -1256,7 +1380,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M018",
@@ -1304,7 +1429,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M019",
@@ -1368,7 +1494,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "N004",
@@ -1404,7 +1531,8 @@
    "hot": false,
    "incomplete": true,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M021",
@@ -1451,7 +1579,8 @@
    "hot": true,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "N006",
@@ -1487,7 +1616,8 @@
    "hot": false,
    "incomplete": true,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "N007",
@@ -1523,7 +1653,8 @@
    "hot": false,
    "incomplete": true,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M022",
@@ -1579,7 +1710,8 @@
    "hot": true,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M023",
@@ -1647,7 +1779,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M024",
@@ -1707,7 +1840,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M026",
@@ -1764,7 +1898,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M028",
@@ -1826,7 +1961,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M029",
@@ -1904,7 +2040,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M030",
@@ -1969,7 +2106,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "N008",
@@ -2021,7 +2159,8 @@
    "hot": false,
    "incomplete": true,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M032",
@@ -2069,7 +2208,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M033",
@@ -2126,7 +2266,8 @@
    "hot": true,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M034",
@@ -2202,7 +2343,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M035",
@@ -2256,7 +2398,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "N009",
@@ -2296,7 +2439,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M038",
@@ -2332,7 +2476,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M040",
@@ -2375,7 +2520,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "F002",
@@ -2411,7 +2557,8 @@
    "hot": false,
    "incomplete": true,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M041",
@@ -2447,7 +2594,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M042",
@@ -2483,7 +2631,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M043",
@@ -2519,7 +2668,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "N010",
@@ -2555,7 +2705,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "N011",
@@ -2591,7 +2742,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M045",
@@ -2627,7 +2779,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "N012",
@@ -2681,7 +2834,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   },
   {
    "id": "M047",
@@ -2717,7 +2871,8 @@
    "hot": false,
    "incomplete": false,
    "soon": false,
-   "mktText": ""
+   "camp": {},
+   "poster": null
   }
  ]
 }
