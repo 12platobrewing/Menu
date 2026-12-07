@@ -325,13 +325,15 @@
     }
    },
    "chef": false,
-   "alg": [],
+   "alg": [
+    "D"
+   ],
    "photo": "photos/N001.webp",
    "photoMode": "photo",
    "focus": "",
    "promo": false,
    "hot": true,
-   "incomplete": true,
+   "incomplete": false,
    "soon": false,
    "camp": {},
    "poster": null
@@ -1068,13 +1070,15 @@
     }
    },
    "chef": false,
-   "alg": [],
+   "alg": [
+    "S"
+   ],
    "photo": "photos/N002.webp",
    "photoMode": "photo",
    "focus": "",
    "promo": false,
    "hot": false,
-   "incomplete": true,
+   "incomplete": false,
    "soon": false,
    "camp": {},
    "poster": null
@@ -1121,13 +1125,15 @@
     }
    },
    "chef": false,
-   "alg": [],
+   "alg": [
+    "S"
+   ],
    "photo": "photos/N003.webp",
    "photoMode": "photo",
    "focus": "",
    "promo": false,
    "hot": false,
-   "incomplete": true,
+   "incomplete": false,
    "soon": false,
    "camp": {},
    "poster": null
@@ -1523,13 +1529,15 @@
     }
    },
    "chef": false,
-   "alg": [],
+   "alg": [
+    "S"
+   ],
    "photo": "photos/N004.webp",
    "photoMode": "photo",
    "focus": "",
    "promo": false,
    "hot": false,
-   "incomplete": true,
+   "incomplete": false,
    "soon": false,
    "camp": {},
    "poster": null
@@ -1608,13 +1616,16 @@
     }
    },
    "chef": false,
-   "alg": [],
+   "alg": [
+    "S",
+    "G"
+   ],
    "photo": "photos/N006.webp",
    "photoMode": "photo",
    "focus": "",
    "promo": false,
    "hot": false,
-   "incomplete": true,
+   "incomplete": false,
    "soon": false,
    "camp": {},
    "poster": null
@@ -1645,13 +1656,16 @@
     }
    },
    "chef": false,
-   "alg": [],
+   "alg": [
+    "G",
+    "V"
+   ],
    "photo": "photos/N007.webp",
    "photoMode": "photo",
    "focus": "",
    "promo": false,
    "hot": false,
-   "incomplete": true,
+   "incomplete": false,
    "soon": false,
    "camp": {},
    "poster": null
@@ -2151,13 +2165,17 @@
     }
    },
    "chef": false,
-   "alg": [],
+   "alg": [
+    "S",
+    "D",
+    "G"
+   ],
    "photo": "photos/N008.webp",
    "photoMode": "photo",
    "focus": "",
    "promo": false,
    "hot": false,
-   "incomplete": true,
+   "incomplete": false,
    "soon": false,
    "camp": {},
    "poster": null
@@ -2549,13 +2567,17 @@
     }
    },
    "chef": false,
-   "alg": [],
+   "alg": [
+    "D",
+    "G",
+    "V"
+   ],
    "photo": "photos/F002.webp",
    "photoMode": "photo",
    "focus": "",
    "promo": false,
    "hot": false,
-   "incomplete": true,
+   "incomplete": false,
    "soon": false,
    "camp": {},
    "poster": null
